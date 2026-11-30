@@ -19,6 +19,6 @@ Hello my name is Oliver but yall can call me Riddle(check my enpronouns for more
 ⟡ Born in 27/05 (or 05/27 depending where you live)
 
 ⟡Iwc if you haven’t read my longer readme
-<img width="285" height="27" alt="image" src="https://github.com/user-attachments/assets/c40fb643-6a52-487b-9281-1d8387193f44" />
+<img width="385" height="27" alt="image" src="https://github.com/user-attachments/assets/c40fb643-6a52-487b-9281-1d8387193f44" />
 
 
